@@ -1,384 +1,165 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
-
-  <title>Mindscape Stories | Feel Every Story</title>
-
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#110d25" />
+  <title>Mindscape Stories | Inside the Mind — The Last Light</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="js/script.js" defer></script>
 </head>
-
 <body>
 
-<div id="emotion-background" aria-hidden="true"></div>
+<div id="emotionSky" class="emotion-sky" aria-hidden="true">
 
-  
+  <div class="sky-wash"></div>
 
+  <div class="sky-glow sky-glow-a"></div>
+  <div class="sky-glow sky-glow-b"></div>
+  <div class="sky-glow sky-glow-c"></div>
 
-<header id="home">
-  <nav class="navbar">
-    <a href="#home" class="logo">
-      <span class="logo-icon">✦</span>
-      <span>mindscape<span class="logo-accent">.</span></span>
-    </a>
+  <div class="sky-horizon"></div>
 
-    <div class="nav-links">
-      <a href="#home" class="active" data-en="Home" data-ar="الرئيسية">Home</a>
-      <a href="#about" data-en="About" data-ar="عنّا">About</a>
-      <a href="#stories" data-en="Stories" data-ar="القصص">Stories</a>
-      <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+</div>
+
+  <div class="film-grain" aria-hidden="true"></div>
+  <div id="lumiGuide" class="lumi-guide" aria-hidden="true">
+    <div class="lumi-aura"></div><div class="lumi-wings"><i></i><i></i></div>
+    <div class="lumi-core"><span class="lumi-eye eye-left"></span><span class="lumi-eye eye-right"></span><span class="lumi-mouth"></span></div>
+    <div class="lumi-spark spark-a">✦</div><div class="lumi-spark spark-b">✧</div><div class="lumi-spark spark-c">✦</div>
+  </div>
+  <div id="lumiSpeech" class="lumi-speech" role="status" aria-live="polite"><span id="lumiSpeechText"></span></div>
+  <div id="lumiHint" class="lumi-hint" data-en="✦ Follow Lumi. Scroll to guide the light." data-ar="✦ اتبع لومي. مرّر لتقود النور.">✦ Follow Lumi. Scroll to guide the light.</div>
+  <button id="lumiSecret" class="lumi-secret" type="button" aria-label="Ask Lumi for a secret" title="Tap Lumi's secret">✧</button>
+  <div class="scene-location" id="sceneLocation" aria-hidden="true"></div>
+  <div class="progress-track" aria-hidden="true"><div id="filmProgress"></div></div>
+  <header class="film-controls">
+    <a class="film-mark" href="#opening" aria-label="Return to beginning"><span class="brand-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span> <span>mindscape.</span></a>
+    <div class="control-group">
+      <button id="languageBtn" class="control" type="button" aria-label="Switch language">🌐 EN</button>
+      <button id="musicBtn" class="control" type="button" aria-label="Play soundtrack" aria-pressed="false">♫ OFF</button>
+      <button id="replayBtn" class="control" type="button" aria-label="Restart story">↺ <span data-en="RESTART" data-ar="من البداية">RESTART</span></button>
     </div>
+  </header>
 
-    <div class="nav-actions">
-     <button id="languageBtn" class="icon-btn" type="button"
-        aria-label="Change language">
-  🌐 EN
-</button>
+  <main id="film">
+    <section class="sequence opening" id="opening" data-scene="opening" aria-label="Opening scene">
+      <div class="stage">
 
-<button id="musicBtn" class="icon-btn" type="button"
-        aria-label="Play background music"
-        aria-pressed="false">
-  ♫
-</button>
-
-      <button id="menuBtn" class="icon-btn mobile-menu" aria-label="Toggle menu">
-        ☰
-      </button>
-    </div>
-  </nav>
-</header>
-
-
-
-<section id="hero" class="hero">
-
-  <div class="hero-background"></div>
+<div class="hero-memory-orbs" aria-hidden="true">
 
   <div class="memory-orb orb-1"></div>
   <div class="memory-orb orb-2"></div>
   <div class="memory-orb orb-3"></div>
   <div class="memory-orb orb-4"></div>
-  <!-- <div class="memory-orb orb-5"></div> -->
+  <div class="memory-orb orb-5"></div>
 
-  <div class="hero-content">
-    
-<div class="hero-tag"
-     data-en="✦ A WORLD OF FEELINGS & STORIES ✦"
-     data-ar="✦ عالم من المشاعر والحكايات ✦">
-  ✦ A WORLD OF FEELINGS & STORIES ✦
 </div>
 
-<h1>
-  <span data-en="Every Feeling" data-ar="كل شعور">
-    Every Feeling
-  </span>
-  <br>
-  <span class="gradient-text"
-        data-en="Has a Story."
-        data-ar="له حكاية.">
-    Has a Story.
-  </span>
-</h1>
-
-<p data-en="Step inside a magical universe where emotions come alive, memories glow, and every story takes you somewhere extraordinary."
-   data-ar="ادخل عالمًا سحريًا تنبض فيه المشاعر بالحياة، وتتوهج فيه الذكريات، وتأخذك كل حكاية إلى مكان استثنائي.">
-  Step inside a magical universe where emotions come alive,
-  memories glow, and every story takes you somewhere extraordinary.
-</p>
-
-<a href="#worlds" class="primary-btn">
-  <span data-en="Enter the Mindscape"
-        data-ar="ادخل عالم المشاعر">
-    Enter the Mindscape
-  </span>
-  <span>✦</span>
-</a>
-```
-
-
-
-
-
-  <div class="hero-decoration star-1">✦</div>
-  <div class="hero-decoration star-2">✧</div>
-  <div class="hero-decoration star-3">✦</div>
-
-</section>
-
-
-
-
-
-   
-
-
-
-<section id="worlds" class="emotion-journey">
-
-
-  <section class="emotion-panel joy-panel" data-emotion="joy">
-
-    <div class="emotion-content">
-
-      <div class="emotion-text">
-
-        <span class="emotion-number">01 / 05</span>
-
-        <h2 data-en="Meet Joy"
-            data-ar="تعرف على الفرح">
-          Meet Joy
-        </h2>
-
-        <h3 data-en="Let your happiness shine!"
-            data-ar="دع سعادتك تتألق!">
-          Let your happiness shine!
-        </h3>
-
-        <p data-en="Joy reminds us that even the smallest moments can become our brightest memories."
-           data-ar="يذكرنا الفرح بأن أصغر اللحظات قد تصبح أجمل ذكرياتنا.">
-          Joy reminds us that even the smallest moments
-          can become our brightest memories.
-        </p>
-
-        <a href="#stories"
-           class="emotion-btn"
-           data-filter="joy">
-
-          <span data-en="Explore Happy Stories ↗"
-                data-ar="اكتشف حكايات سعيدة ↗">
-            Explore Happy Stories ↗
-          </span>
-
-        </a>
-
+        <div class="ambient-stars" aria-hidden="true"></div>
+        <div class="halo halo-purple" aria-hidden="true"></div>
+        <div class="center-orb opening-orb" aria-hidden="true"></div>
+        <div class="opening-copy cinematic-copy">
+          <p class="eyebrow" data-en="INSIDE THE MIND · AN EMOTION-POWERED ADVENTURE" data-ar="داخل العقل · مغامرة تقودها المشاعر">INSIDE THE MIND · AN EMOTION-POWERED ADVENTURE</p>
+          <div class="emotion-signature" aria-label="Joy, Sadness, Anger, Fear, Disgust"><span>JOY</span><span>SADNESS</span><span>ANGER</span><span>FEAR</span><span>DISGUST</span></div>
+          <h1 data-en="THE LAST LIGHT" data-ar="النور الأخير">THE LAST LIGHT</h1>
+          <p class="line" data-en="In a world made of memories, one light held everything together." data-ar="في عالم تصنعه الذكريات، كان نور واحد يجمع كل شيء.">In a world made of memories, one light held everything together.</p>
+          <span class="scroll-cue" data-en="SCROLL TO BEGIN ↓" data-ar="مرّر لتبدأ ↓">SCROLL TO BEGIN ↓</span>
+        </div>
       </div>
+    </section>
 
-      <div class="emotion-character">
-        <img src="assets/joy.png"
-             alt="Original joyful yellow character">
+    <section class="sequence collapse" data-scene="collapse" aria-label="The disappearance">
+      <div class="stage">
+        <div class="halo halo-gold" aria-hidden="true"></div>
+        <div class="headquarters-console" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="pedestal" aria-hidden="true"></div>
+        <div class="center-orb lost-orb" aria-hidden="true"></div>
+        <div class="shards" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
+        <div class="cinematic-copy scene-copy">
+          <p class="eyebrow" data-en="01 · THE DISAPPEARANCE" data-ar="٠١ · الاختفاء">01 · THE DISAPPEARANCE</p>
+          <h2 data-en="And then… it went dark." data-ar="ثم... انطفأ النور.">And then… it went dark.</h2>
+          <p class="line" data-en="The brightest memory cracked. Its five pieces scattered across the Mindscape." data-ar="تصدّعت ألمع ذكرى، وتناثرت أجزاؤها الخمسة في عالم المشاعر.">The brightest memory cracked. Its five pieces scattered across the Mindscape.</p>
+        </div>
       </div>
+    </section>
 
-    </div>
-
-    <div class="emotion-decoration">☀ ✦ ☀ ✧</div>
-
-  </section>
-
-
-
-  <section class="emotion-panel sadness-panel" data-emotion="sadness">
-
-    <div class="emotion-content">
-
-      <div class="emotion-text">
-
-        <span class="emotion-number">02 / 05</span>
-
-        <h2 data-en="Meet Sadness"
-            data-ar="تعرف على الحزن">
-          Meet Sadness
-        </h2>
-
-        <h3 data-en="Every tear has a meaning."
-            data-ar="لكل دمعة معنى.">
-          Every tear has a meaning.
-        </h3>
-
-        <p data-en="Sadness helps us slow down, understand our feelings, and connect with the people we love."
-           data-ar="يساعدنا الحزن على التمهل وفهم مشاعرنا والتقرب من الأشخاص الذين نحبهم.">
-          Sadness helps us slow down, understand our
-          feelings, and connect with the people we love.
-        </p>
-
-        <a href="#stories"
-           class="emotion-btn"
-           data-filter="sadness">
-
-          <span data-en="Explore Touching Stories ↗"
-                data-ar="اكتشف حكايات مؤثرة ↗">
-            Explore Touching Stories ↗
-          </span>
-
-        </a>
-
+    <section class="sequence joy-scene" data-scene="joy" aria-label="Joy follows the spark">
+      <div class="stage">
+        <div class="landscape landscape-joy" aria-hidden="true"></div>
+        <div class="character joy-character"><img src="assets/images/joy.png" alt="Joy" /></div>
+        <div class="firefly" aria-hidden="true">✦</div>
+        <div class="cinematic-copy scene-copy">
+          <p class="eyebrow" data-en="02 · THE CHASE" data-ar="٠٢ · المطاردة">02 · THE CHASE</p>
+          <h2 data-en="“I can fix this!”" data-ar="«يمكنني إصلاح هذا!»">“I can fix this!”</h2>
+          <p class="line" data-en="Joy raced after the first golden spark. She tried to make it shine with laughter… but the light kept fading." data-ar="اندفعت فرح خلف أول شرارة ذهبية. حاولت إضاءتها بالضحك... لكن نورها استمر في الخفوت.">Joy raced after the first golden spark. She tried to make it shine with laughter… but the light kept fading.</p>
+        </div>
       </div>
+    </section>
 
-      <div class="emotion-character">
-        <img src="assets/sadness.png"
-             alt="Original thoughtful blue character">
+    <section class="sequence sadness-scene" data-scene="sadness" aria-label="Sadness reveals the truth">
+      <div class="stage">
+        <div class="rain" aria-hidden="true"></div>
+        <div class="water-reflection" aria-hidden="true"></div>
+        <div class="character sadness-character"><img src="assets/images/sadness.png" alt="Sadness" /></div>
+        <div class="cinematic-copy scene-copy">
+          <p class="eyebrow" data-en="03 · THE TRUTH" data-ar="٠٣ · الحقيقة">03 · THE TRUTH</p>
+          <h2 data-en="“You cannot erase the tears.”" data-ar="«لا يمكنك محو الدموع.»">“You cannot erase the tears.”</h2>
+          <p class="line" data-en="Sadness touched the fading memory. A forgotten goodbye appeared. The memory wasn't broken. Someone had tried to keep only its happy part." data-ar="لمست حزن الذكرى الباهتة، فظهر وداع منسي. لم تكن الذكرى مكسورة؛ بل حاول أحدهم الاحتفاظ بجزئها السعيد فقط.">Sadness touched the fading memory. A forgotten goodbye appeared. The memory wasn't broken. Someone had tried to keep only its happy part.</p>
+        </div>
       </div>
+    </section>
 
-    </div>
-
-    <div class="emotion-decoration">☁ ☂ ☁ ✧</div>
-
-  </section>
-
-
-
-  <section class="emotion-panel anger-panel" data-emotion="anger">
-
-    <div class="emotion-content">
-
-      <div class="emotion-text">
-
-        <span class="emotion-number">03 / 05</span>
-
-        <h2 data-en="Meet Anger"
-            data-ar="تعرف على الغضب">
-          Meet Anger
-        </h2>
-
-        <h3 data-en="Feel the fire inside."
-            data-ar="اشعر بالقوة بداخلك.">
-          Feel the fire inside.
-        </h3>
-
-        <p data-en="Anger reminds us to stand up for what matters and turn powerful feelings into positive action."
-           data-ar="يذكرنا الغضب بأهمية الدفاع عما نؤمن به وتحويل مشاعرنا القوية إلى أفعال إيجابية.">
-          Anger reminds us to stand up for what matters
-          and turn powerful feelings into positive action.
-        </p>
-
-        <a href="#stories"
-           class="emotion-btn"
-           data-filter="anger">
-
-          <span data-en="Explore Bold Stories ↗"
-                data-ar="اكتشف حكايات جريئة ↗">
-            Explore Bold Stories ↗
-          </span>
-
-        </a>
-
+    <section class="sequence storm-scene" data-scene="storm" aria-label="The emotions face the storm">
+      <div class="stage">
+        <div class="storm-ring" aria-hidden="true"></div>
+        <div class="lightning" aria-hidden="true"></div>
+        <div class="ensemble" aria-label="Anger, Fear, and Disgust">
+          <img class="anger-img" src="assets/images/anger.png" alt="Anger" />
+          <img class="fear-img" src="assets/images/fear.png" alt="Fear" />
+          <img class="disgust-img" src="assets/images/disgust.png" alt="Disgust" />
+        </div>
+        <div class="cinematic-copy scene-copy">
+          <p class="eyebrow" data-en="04 · THE STORM" data-ar="٠٤ · العاصفة">04 · THE STORM</p>
+          <h2 data-en="Every feeling had a purpose." data-ar="لكل شعور دور.">Every feeling had a purpose.</h2>
+          <p class="line" data-en="Anger pushed them forward. Fear saw the danger. Disgust recognized what didn't belong. No one could do it alone." data-ar="دفعهم الغضب للأمام، ورأى الخوف الخطر، وميّز الاشمئزاز ما لا ينتمي. لم يستطع أي منهم النجاح وحده.">Anger pushed them forward. Fear saw the danger. Disgust recognized what didn't belong. No one could do it alone.</p>
+        </div>
       </div>
+    </section>
 
-      <div class="emotion-character">
-        <img src="assets/anger.png"
-             alt="Original fiery red character">
+    <section class="sequence choice-scene" data-scene="choice" aria-label="Help restore the memory">
+      <div class="stage">
+        <div class="choice-aura" aria-hidden="true"></div>
+        <div class="memory-heart" id="memoryHeart" aria-hidden="true">✦</div>
+        <div class="cinematic-copy choice-copy">
+          <p class="eyebrow" data-en="05 · THE CHOICE" data-ar="٠٥ · الاختيار">05 · THE CHOICE</p>
+          <h2 data-en="The memory needs you." data-ar="الذكرى تحتاج إليك.">The memory needs you.</h2>
+          <p class="line" data-en="Will you let the memory hold every feeling, even the painful ones?" data-ar="هل ستسمح للذكرى بأن تحتفظ بكل مشاعرها، حتى المؤلمة منها؟">Will you let the memory hold every feeling, even the painful ones?</p>
+          <button class="accept-btn" id="acceptBtn" type="button" aria-pressed="false" data-en="✦ ACCEPT EVERY FEELING" data-ar="✦ أتقبل كل المشاعر">✦ ACCEPT EVERY FEELING</button>
+          <p class="choice-feedback" id="choiceFeedback" role="status" aria-live="polite"></p>
+        </div>
       </div>
+    </section>
 
-    </div>
-
-    <div class="emotion-decoration">✦ 🔥 ✦</div>
-
-  </section>
-
-
-
-  <section class="emotion-panel fear-panel" data-emotion="fear">
-
-    <div class="emotion-content">
-
-      <div class="emotion-text">
-
-        <span class="emotion-number">04 / 05</span>
-
-        <h2 data-en="Meet Fear"
-            data-ar="تعرف على الخوف">
-          Meet Fear
-        </h2>
-
-        <h3 data-en="Bravery starts with one step."
-            data-ar="الشجاعة تبدأ بخطوة.">
-          Bravery starts with one step.
-        </h3>
-
-        <p data-en="Fear keeps us alert, but courage helps us explore the unknown and discover our strength."
-           data-ar="يجعلنا الخوف أكثر حذرًا، لكن الشجاعة تساعدنا على استكشاف المجهول واكتشاف قوتنا.">
-          Fear keeps us alert, but courage helps us
-          explore the unknown and discover our strength.
-        </p>
-
-        <a href="#stories"
-           class="emotion-btn"
-           data-filter="fear">
-
-          <span data-en="Explore Brave Stories ↗"
-                data-ar="اكتشف حكايات شجاعة ↗">
-            Explore Brave Stories ↗
-          </span>
-
-        </a>
-
+    <section class="sequence finale" data-scene="finale" aria-label="The memory returns">
+      <div class="stage">
+        <div class="finale-rays" aria-hidden="true"></div>
+        <div class="final-shards" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
+        <div class="center-orb restored-orb" aria-hidden="true"></div>
+        <div class="cinematic-copy finale-copy">
+          <p class="eyebrow" data-en="06 · THE LAST LIGHT" data-ar="٠٦ · النور الأخير">06 · THE LAST LIGHT</p>
+          <h2 data-en="Nothing was missing after all." data-ar="لم يكن هناك شيء ناقص في النهاية.">Nothing was missing after all.</h2>
+          <p class="line" data-en="The memory glowed again—not because the sadness disappeared, but because every feeling finally belonged." data-ar="أضاءت الذكرى من جديد، ليس لأن الحزن اختفى، بل لأن كل شعور وجد مكانه فيها.">The memory glowed again—not because the sadness disappeared, but because every feeling finally belonged.</p>
+          <p class="end-card" data-en="THE END · EVERY FEELING HAS A STORY" data-ar="النهاية · لكل شعور حكاية">THE END · EVERY FEELING HAS A STORY</p>
+          <button id="watchAgain" class="watch-again" type="button" data-en="↺ EXPERIENCE IT AGAIN" data-ar="↺ عِش الحكاية مجددًا">↺ EXPERIENCE IT AGAIN</button>
+        </div>
       </div>
-
-      <div class="emotion-character">
-        <img src="assets/fear.png"
-             alt="Original nervous purple character">
-      </div>
-
-    </div>
-
-    <div class="emotion-decoration">☾ ✧ ✦ ☾</div>
-
-  </section>
-
-
-
-  <section class="emotion-panel disgust-panel" data-emotion="disgust">
-
-    <div class="emotion-content">
-
-      <div class="emotion-text">
-
-        <span class="emotion-number">05 / 05</span>
-
-        <h2 data-en="Meet Disgust"
-            data-ar="تعرف على الاشمئزاز">
-          Meet Disgust
-        </h2>
-
-        <h3 data-en="Trust your own taste!"
-            data-ar="ثق بذوقك الخاص!">
-          Trust your own taste!
-        </h3>
-
-        <p data-en="Disgust helps us set boundaries, discover our preferences, and celebrate what makes us unique."
-           data-ar="يساعدنا الاشمئزاز على وضع حدودنا واكتشاف تفضيلاتنا والاحتفاء بما يجعلنا مميزين.">
-          Disgust helps us set boundaries, discover our
-          preferences, and celebrate what makes us unique.
-        </p>
-
-        <a href="#stories"
-           class="emotion-btn"
-           data-filter="disgust">
-
-          <span data-en="Explore Unique Stories ↗"
-                data-ar="اكتشف حكايات مميزة ↗">
-            Explore Unique Stories ↗
-          </span>
-
-        </a>
-
-      </div>
-
-      <div class="emotion-character">
-        <img src="assets/disgust.png"
-             alt="Original confident green character">
-      </div>
-
-    </div>
-
-    <div class="emotion-decoration">✿ ❀ ✿</div>
-
-  </section>
-
-</section>
-
-
-    <section id="stories"></section>
-    <section id="featured"></section>
-    <section id="journey"></section>
-    <section id="about"></section>
-    <section id="your-memory"></section>
+    </section>
   </main>
-
-  <footer id="contact"></footer>
-
+  <div id="lumiConstellation" class="lumi-constellation" aria-hidden="true"></div>
+  <audio id="soundtrack" src="assets/audio/ambient.mp3" preload="none" loop></audio>
 </body>
 </html>
